@@ -1,32 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
 
 :root {
-  --bg: #f6f1ea;
-  --surface: #efe6da;
-  --ink: #3b2f27;
-  --muted: #7a6a5c;
-  --accent: #b5653f;
-  --accent-dark: #8f4a2b;
-  --line: #ddd0bf;
+  --ink: #1f1f1f;
+  --muted: #555;
+  --line: #dedede;
+  --band: #e8e9e4;
+  --link: #2f5d8c;
 
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'EB Garamond', Garamond, Georgia, serif;
+  font-size: 18px;
   line-height: 1.6;
   color: var(--ink);
-  background: var(--bg);
+  background: #fff;
   -webkit-font-smoothing: antialiased;
 }
 
 * { box-sizing: border-box; }
-
-body { margin: 0; }
-
-h1, h2, h3, .brand {
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 600;
-  line-height: 1.15;
-  margin: 0 0 0.5em;
-}
-
-a { color: var(--accent-dark); }
-
 html { scroll-behavior: smooth; }
+body { margin: 0; }
+img { display: block; max-width: 100%; }
+
+h1, h2, h3 { font-weight: 400; line-height: 1.15; margin: 0; }
+a { color: var(--link); }
