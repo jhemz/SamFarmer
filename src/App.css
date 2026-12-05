@@ -22,7 +22,7 @@
 /* Hero */
 .hero {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1.25fr;
   gap: 3rem;
   align-items: center;
   padding-bottom: 4rem;
@@ -39,7 +39,7 @@
 .hero h1 { font-size: clamp(2.6rem, 5vw, 3.6rem); margin-bottom: 1.5rem; }
 .hero p { margin: 0 0 1.75rem; }
 .text-link { font-size: 0.9rem; }
-.hero-img { max-height: 620px; width: auto; max-width: 100%; object-fit: contain; justify-self: center; }
+.hero-img { max-height: min(880px, 90vh); width: auto; max-width: 100%; object-fit: contain; justify-self: center; }
 
 /* Work */
 .work { padding-top: 1.5rem; }
@@ -134,7 +134,7 @@ figcaption { font-size: 0.75rem; color: var(--muted); margin-top: 0.75rem; }
   .site-header nav { gap: 1.25rem; flex-wrap: wrap; }
   .hero, .about, .trade-inner, .misty { grid-template-columns: 1fr; }
   .hero { gap: 2rem; }
-  .hero-img { order: -1; max-height: 360px; }
+  .hero-img { order: -1; max-height: 70vh; }
   .section-head { flex-direction: column; gap: 0.5rem; }
   .grid.wide-narrow, .grid.thirds { grid-template-columns: 1fr; gap: 0; }
   .grid.wide-narrow figure img { height: auto; aspect-ratio: 4 / 5; }
