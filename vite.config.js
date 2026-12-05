@@ -4,7 +4,6 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  // Relative base so the built site works on GitHub Pages at either
-  // https://<user>.github.io/ or https://<user>.github.io/<repo>/
+  // Relative base: works at https://jhemz.github.io/SamFarmer/ and on a custom domain
   base: './',
 })
